@@ -1,0 +1,31 @@
+Hey Data Engineer, In Data Science/Bit Data Analytics, how to handle missing values from structured data store? Please, provide various ways to identify missing values as well as handle them such a way that Data Analtyics does not suffer instead have positive impact because of very well done data pre-processing/applied cleaning. Do include Bayes theorem and other probability or general maths based solutions too.
+
+Understanding missing values
+MCAR (Missing completely at random)(Missingness is unrelated to any variable)
+MAR (Missing at random)(Missingness depends on observed variables)(predictable using known variables in the dataset)
+MNAR (Missing not at random)(Missingness depends on the missing value itself)(Not predictable as true value is intentionally or systematically hidden)(Not easily recoverable; Introduces bias if imputed naivly)
+
+Identifying missing values
+SQL
+select * from mytable where mycolumn is null;
+
+Handling missing values
+Remove rows (easy and fast but information loss possible)
+Remove columns
+Mean imputation (easy but reduces variance)
+Median imputation(Best for skewed distributions)
+Mode imputation (For categorical attributes)
+Group-wise imputation
+Time-series (Forward fill, backward fill, linear interpolation)
+ML Imputation (prediction -- regression imputation, decision tree imputation)
+Multiple at once
+Bayesian methods
+Probability
+Domain specific/SME assistance
+Evaluate imputation quality
+
+
+
+
+
+

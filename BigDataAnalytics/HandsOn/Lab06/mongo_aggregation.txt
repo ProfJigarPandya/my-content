@@ -24,5 +24,7 @@ db.Students.aggregate({$group:{_id: "$StudentId", TotalMarks:{$sum:"$marks"} }})
 
 db.Students.find().sort({subject:1,marks:-1})
 
+db.Students.find().sort({subject:1}).sort({marks:-1})
+
  db.Students.find({StudentId:1},{subject:1, marks:1, _id:0})
 
